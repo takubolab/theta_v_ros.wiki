@@ -18,6 +18,7 @@ sudo make install
 
 # libuvc-theta をビルド・インストール
 git clone https://github.com/ricohapi/libuvc-theta
+cd libuvc-theta
 mkdir build
 cd build
 cmake ..
@@ -28,7 +29,8 @@ sudo make install
 動作確認用のサンプルです。カメラが画像を取れているか確認してください。
 ```
 git clone https://github.com/codetricity/libuvc-theta-sample
-cd gst
+
+cd libuvc-theta-sample/gst
 make
 ./gst_viewer
 ```
