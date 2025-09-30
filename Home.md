@@ -29,7 +29,6 @@ sudo make install
 動作確認用のサンプルです。カメラが画像を取れているか確認してください。
 ```
 git clone https://github.com/codetricity/libuvc-theta-sample
-
 cd libuvc-theta-sample/gst
 make
 ./gst_viewer
