@@ -44,10 +44,10 @@ git clone https://github.com/takubolab/theta_v_ros.git -b humble
 colcon build
 ```
 
+以下のコマンドで画像がパブリッシュされます。画像はrqtで確認できます。
 ```
 ros2 launch theta_v_ros theta.launch.py
 ```
-以上のコマンドで画像がパブリッシュされます。画像はrqtで確認できます。
 
 [参考]
 https://qiita.com/onushi-k/items/8440ba1add465ba9c38b
